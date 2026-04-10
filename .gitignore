@@ -1,0 +1,17 @@
+# Python bytecode
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Large model weights (too big for GitHub — store separately or use Git LFS)
+model_artifacts/disaster_classifier.pt
+
+# Environment variables
+.env
+.env.*
+
+# OS junk
+.DS_Store
+Thumbs.db

@@ -1,0 +1,18 @@
+# Core Dependencies
+streamlit>=1.28.0
+torch>=2.0.0
+transformers>=4.35.0
+pandas>=2.0.0
+numpy>=1.24.0,<2.0
+
+# NLP
+spacy>=3.7.0
+fuzzywuzzy>=0.18.0
+python-Levenshtein>=0.21.0
+
+# Utilities
+pathlib>=1.0.1
+pydeck>=0.8.0
+
+# Note: Download spaCy model with:
+# python -m spacy download en_core_web_sm

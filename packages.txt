@@ -1,0 +1,2 @@
+# System packages for Streamlit Cloud
+# Required for spaCy and other NLP operations
