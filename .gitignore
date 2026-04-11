@@ -5,9 +5,6 @@ __pycache__/
 *.pyo
 *.pyd
 
-# Large model weights (too big for GitHub — store separately or use Git LFS)
-model_artifacts/disaster_classifier.pt
-
 # Environment variables
 .env
 .env.*
